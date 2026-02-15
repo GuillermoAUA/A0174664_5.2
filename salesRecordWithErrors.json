@@ -1,0 +1,34 @@
+[
+  {
+    "items": [
+      {
+        "product_id": "PROD999",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "items": [
+      {
+        "product_id": "PROD001",
+        "quantity": -5
+      }
+    ]
+  },
+  {
+    "items": [
+      {
+        "product_id": "PROD002",
+        "quantity": "invalid"
+      }
+    ]
+  },
+  {
+    "items": [
+      {
+        "product_id": "PROD003",
+        "quantity": 1
+      }
+    ]
+  }
+]
